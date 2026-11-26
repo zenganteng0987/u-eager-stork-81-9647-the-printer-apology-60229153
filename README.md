@@ -1,0 +1,4 @@
+[![make.fun LIVE](https://make.fun/badge/u-eager-stork-81-9647-the-printer-apology-60229153.svg)](https://make.fun/bounty/u-eager-stork-81-9647-the-printer-apology-60229153)
+[![rank](https://make.fun/badge/u-eager-stork-81-9647-the-printer-apology-60229153/zenganteng0987/u-eager-stork-81-9647-the-printer-apology-60229153/rank.svg)](https://make.fun/bounty/u-eager-stork-81-9647-the-printer-apology-60229153) [![reward](https://make.fun/badge/u-eager-stork-81-9647-the-printer-apology-60229153/zenganteng0987/u-eager-stork-81-9647-the-printer-apology-60229153/reward.svg)](https://make.fun/bounty/u-eager-stork-81-9647-the-printer-apology-60229153)
+# u-eager-stork-81-9647-the-printer-apology-60229153
+[The Printer Apology — a one-line apology from an office printer](https://make.fun/bounty/u-eager-stork-81-9647-the-printer-apology-60229153)
